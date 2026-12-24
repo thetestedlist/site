@@ -1,0 +1,32 @@
+:root{color-scheme:light;--bg:#faf8f3;--ink:#1b1d1a;--soft:#5d625a;--line:#e4e0d6;--card:#fff;--acc:#1f7a4d;--acc2:#e46f1e;--tint:#eef5ef}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.12;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(32px,5.6vw,52px)}h2{font-size:clamp(26px,3.6vw,36px)}h3{font-size:20px}
+p{margin:0 0 1em}
+a{color:var(--acc)}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+.narrow{max-width:760px}
+.top{border-bottom:1px solid var(--line);background:var(--bg)}
+.top .w{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-family:Fraunces,Georgia,serif;font-weight:700;font-size:21px;color:var(--ink);text-decoration:none}
+.logo svg{flex:none}
+.nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+.nav a{color:var(--soft);text-decoration:none;padding:10px 0}
+.nav a:hover,.nav a:focus-visible{color:var(--ink)}
+.disc{background:var(--ink);color:#e9e6dd;font-size:13px;text-align:center;padding:8px 16px}
+.disc a{color:#fff}
+.btn{display:inline-block;background:var(--acc2);color:#fff;font-weight:600;font-size:18px;padding:16px 28px;border-radius:10px;text-decoration:none;min-height:44px;text-align:center}
+.btn:hover,.btn:focus-visible{background:#c95b10;outline:3px solid var(--ink);outline-offset:2px}
+.btn.ghost{background:transparent;color:var(--acc);border:2px solid var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);background:var(--tint);padding:4px 10px;border-radius:99px;margin-bottom:12px}
+.muted{color:var(--soft)}
+section{padding:56px 0}
+.foot{border-top:1px solid var(--line);padding:32px 0 48px;font-size:14px;color:var(--soft)}
+.foot .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.foot a{color:var(--soft)}
+.prose h2{margin-top:1.4em}
+.prose ul{padding-left:1.2em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

@@ -68,6 +68,9 @@ qp('track', 'ViewContent');
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://q.quora.com/_/ad/44787e2f25784ff3b91bfc83f29cf198/pixel?tag=ViewContent&noscript=1"/></noscript>
 <!-- End of Quora Pixel Code -->
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zy8tqdu1gy");
+</script>
 </head>
 <body>
 <div class="disc">Independent review page. If you buy through our link we may earn a commission, at no extra cost to you. <a href="/disclosure/">Details</a></div>
@@ -196,6 +199,7 @@ qp('track', 'ViewContent');
   if(q.get('ttclid')||src==='tiktok'){add.traffic_source='tiktok';add.traffic_type='paid';}
   else if(src){add.traffic_source=src.replace(/[^a-z0-9_-]/g,'').slice(0,30);add.traffic_type='paid';}
   ['campaign','adgroup','ad','creative'].forEach(function(k){var v=q.get(k);if(v&&v.indexOf('__')!==0)add[k]=v.slice(0,100);});
+  try{if(window.clarity){clarity('set','source',src||(q.get('ttclid')?'tiktok':'direct'));clarity('set','campaign',q.get('campaign')||'');}}catch(_){}
   var t=q.get('ttclid'); if(t){add.ttclid=t; add.extclid=t;}
   if(!Object.keys(add).length) return;
   document.querySelectorAll('a[href*="hop.clickbank.net"]').forEach(function(a){

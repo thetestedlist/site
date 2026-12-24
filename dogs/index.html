@@ -35,6 +35,18 @@ summary{cursor:pointer;font-weight:600;padding:16px 0;min-height:44px}
 details p{color:var(--soft)}
 .final{text-align:center}
 .final p{color:var(--soft);max-width:34em;margin:0 auto 24px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.facts span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:15px}
+.game{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+.game ol{padding-left:1.2em}.game li{margin:8px 0}
+.game .card svg{width:100%;height:auto;display:block}
+.tbl{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+.tbl th,.tbl td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl thead th{background:var(--tint);font-weight:600}
+.tbl td:first-child{font-weight:600;color:var(--soft)}
+.tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.sticky{display:none}
+@media (max-width:760px){.game{grid-template-columns:1fr}.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--ink);padding:10px 14px;gap:12px;align-items:center;justify-content:space-between;box-shadow:0 -6px 20px rgb(0 0 0/.15)}.sticky span{color:#e9e6dd;font-size:14px}.sticky .btn{padding:12px 18px;font-size:16px}body{padding-bottom:72px}}
 @media (max-width:760px){.hero .w,.fit{grid-template-columns:1fr}.art{order:-1}}
 </style>
 </head>
@@ -48,15 +60,16 @@ details p{color:var(--soft)}
 <section class="hero"><div class="w">
   <div>
     <span class="tag">Dogs · Online course</span>
-    <h1>Barking, jumping, chewing? Try training the brain, not just the behavior.</h1>
-    <p class="lead">Brain Training for Dogs is an online course of short games that give your dog a mental workout. The idea is simple: a bored dog makes its own fun, and that's usually the stuff you hate.</p>
+    <h1>Your dog isn't bad. He's bored.</h1>
+    <p class="lead">Brain Training for Dogs is an online course of short games that give your dog a mental workout. Barking, jumping and chewing are often a bored brain making its own fun. Give that brain a job and a lot of the bad stuff has less room to grow.</p>
     <ul class="ticks">
       <li>Made by Adrienne Farricelli, a CPDT-KA certified dog trainer</li>
       <li>Force-free: rewards and games, no shouting, no punishment tools</li>
       <li>Short sessions you can fit around a normal day</li>
     </ul>
-    <a class="btn" href="https://hop.clickbank.net/?affiliate=mzmza&amp;vendor=brainydogs&amp;tid=ttldogs" rel="sponsored nofollow">See the course and price</a>
-    <small>Opens the official course page. Price and refund terms are shown there.</small>
+    <div class="facts"><span><b>$67</b> one-time</span><span><b>60-day</b> money-back guarantee</span><span><b>Online</b> instant access</span></div>
+    <a class="btn" href="https://hop.clickbank.net/?affiliate=mzmza&amp;vendor=brainydogs&amp;tid=ttl_hero" rel="sponsored nofollow">See the course on the official site</a>
+    <small>Price and guarantee as stated on the seller's page in December 2026. Check the order page before you pay.</small>
   </div>
   <div class="art"><svg viewBox="0 0 400 320" role="img" aria-label="Illustration of a dog solving a treat puzzle while its owner watches">
     <rect x="0" y="250" width="400" height="70" fill="#d5e6d8"/>
@@ -101,9 +114,46 @@ details p{color:var(--soft)}
     <div><small>Level 7</small>Einstein</div>
   </div>
   <p>On top of the levels there are trick-training videos, an obedience basics section, a library of articles on specific behavior problems, and a members' forum. Everything is online, so you can open it on your phone in the yard.</p>
+  <p><a class="btn ghost" href="https://hop.clickbank.net/?affiliate=mzmza&amp;vendor=brainydogs&amp;tid=ttl_mid" rel="sponsored nofollow">See the full curriculum</a></p>
+</div></section>
+
+<section><div class="w game">
+  <div>
+    <span class="tag">Free · Try it tonight</span>
+    <h2>A 2-minute brain game you can try right now</h2>
+    <p class="muted">You don't need the course for this one. It shows you the idea behind it.</p>
+    <ol>
+      <li>Grab a muffin tin and a few tennis balls (or rolled-up socks).</li>
+      <li>Let your dog watch you drop a small treat into 3 or 4 cups.</li>
+      <li>Cover every cup with a ball, treats or not.</li>
+      <li>Say "find it" and let your dog work out how to move the balls.</li>
+      <li>Stop while it's still fun. Two or three rounds is plenty.</li>
+    </ol>
+    <p class="muted">If your dog liked that, the course has 21 games built the same way, getting harder level by level.</p>
+  </div>
+  <div class="card"><svg viewBox="0 0 320 220" role="img" aria-label="Illustration of a muffin tin with tennis balls covering treats">
+    <rect x="20" y="70" width="280" height="120" rx="14" fill="#9aa3a8"/>
+    <g fill="#6f787d"><circle cx="70" cy="105" r="26"/><circle cx="130" cy="105" r="26"/><circle cx="190" cy="105" r="26"/><circle cx="250" cy="105" r="26"/><circle cx="70" cy="160" r="26"/><circle cx="130" cy="160" r="26"/><circle cx="190" cy="160" r="26"/><circle cx="250" cy="160" r="26"/></g>
+    <g fill="#d7e34a" stroke="#a9b52c" stroke-width="2"><circle cx="70" cy="102" r="22"/><circle cx="190" cy="102" r="22"/><circle cx="130" cy="157" r="22"/><circle cx="250" cy="157" r="22"/></g>
+    <circle cx="130" cy="105" r="8" fill="#b36b2c"/><circle cx="250" cy="105" r="8" fill="#b36b2c"/><circle cx="70" cy="160" r="8" fill="#b36b2c"/>
+    <path d="M232 40c8-14 30-14 36 0" stroke="#1f7a4d" stroke-width="4" fill="none" stroke-linecap="round"/><text x="200" y="30" font-family="Inter,sans-serif" font-size="15" fill="#1f7a4d" font-weight="600">find it!</text>
+  </svg></div>
 </div></section>
 
 <section class="alt"><div class="w">
+  <h2>How it compares to the alternatives</h2>
+  <div class="tblwrap"><table class="tbl">
+    <thead><tr><th></th><th>Brain Training for Dogs</th><th>Free YouTube videos</th><th>Private trainer</th></tr></thead>
+    <tbody>
+      <tr><td>Cost</td><td>$67 one-time</td><td>Free</td><td>Often $50–$150+ per session</td></tr>
+      <tr><td>Structure</td><td>7 levels in a set order</td><td>Scattered, no plan</td><td>Plan made for your dog</td></tr>
+      <tr><td>Feedback on your dog</td><td>None, self-paced</td><td>None</td><td>Hands-on, in person</td></tr>
+      <tr><td>Best for</td><td>Everyday problems: barking, jumping, chewing, pulling</td><td>Quick tips</td><td>Serious or dangerous behavior</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section><div class="w">
   <h2>Who it suits, and who should skip it</h2>
   <div class="fit">
     <div class="card"><h3>A good fit if…</h3><ul>
@@ -124,7 +174,7 @@ details p{color:var(--soft)}
   <h2>Questions people ask</h2>
   <details><summary>Is it a physical product?</summary><p>No. It's an online members' area with written lessons, photos and videos. You get access after ordering.</p></details>
   <details><summary>Does it work for older dogs and puppies?</summary><p>The games start very simple, and there's a puppy section. Older dogs can learn new games too; go at your dog's pace.</p></details>
-  <details><summary>How much does it cost, and can I get a refund?</summary><p>The current price and the refund terms are shown on the official order page, which is handled by ClickBank. Check them there before you buy.</p></details>
+  <details><summary>How much does it cost, and can I get a refund?</summary><p>In December 2026 the seller's page listed $67 as a one-time payment with a 60-day money-back guarantee. Payment and refunds are handled by ClickBank. Check the order page for the current price in your country before you pay.</p></details>
   <details><summary>Will it fix aggression?</summary><p>Don't rely on any online course for a dog that bites or seriously threatens people. Get in-person help from a vet and a qualified behaviorist.</p></details>
   <details><summary>Who are you?</summary><p>We're an independent review site. We don't own this course. <a href="/about/">More about us</a>.</p></details>
 </div></section>
@@ -132,12 +182,13 @@ details p{color:var(--soft)}
 <section class="alt final"><div class="w">
   <h2>Ready to give your dog something better to do?</h2>
   <p>Have a look at the course page, check the price and the refund terms, and decide for yourself.</p>
-  <a class="btn" href="https://hop.clickbank.net/?affiliate=mzmza&amp;vendor=brainydogs&amp;tid=ttldogs" rel="sponsored nofollow">See Brain Training for Dogs</a>
+  <a class="btn" href="https://hop.clickbank.net/?affiliate=mzmza&amp;vendor=brainydogs&amp;tid=ttl_final" rel="sponsored nofollow">See Brain Training for Dogs</a>
 </div></section>
 
 <footer class="foot"><div class="w">
   <span>© 2026 The Tested List · TheTestedList.com · Independent site, not owned or endorsed by the course creator.</span>
   <span><a href="/disclosure/">Affiliate disclosure</a> · <a href="/privacy/">Privacy</a> · <a href="/about/">About</a></span>
 </div></footer>
+<div class="sticky"><span>$67 · 60-day guarantee</span><a class="btn" href="https://hop.clickbank.net/?affiliate=mzmza&amp;vendor=brainydogs&amp;tid=ttl_sticky" rel="sponsored nofollow">See the course</a></div>
 </body>
 </html>

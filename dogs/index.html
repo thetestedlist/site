@@ -49,6 +49,15 @@ details p{color:var(--soft)}
 @media (max-width:760px){.game{grid-template-columns:1fr}.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--ink);padding:10px 14px;gap:12px;align-items:center;justify-content:space-between;box-shadow:0 -6px 20px rgb(0 0 0/.15)}.sticky span{color:#e9e6dd;font-size:14px}.sticky .btn{padding:12px 18px;font-size:16px}body{padding-bottom:72px}}
 @media (max-width:760px){.hero .w,.fit{grid-template-columns:1fr}.art{order:-1}}
 </style>
+<!-- TikTok Pixel -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script");n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+  ttq.load('DCMJU0JC77U8PGS35R10');
+  ttq.page();
+  ttq.track('ViewContent',{content_id:'btfd',content_name:'Brain Training for Dogs',content_type:'product',value:67,currency:'USD'});
+}(window, document, 'ttq');
+</script>
 </head>
 <body>
 <div class="disc">Independent review page. If you buy through our link we may earn a commission, at no extra cost to you. <a href="/disclosure/">Details</a></div>
@@ -203,6 +212,9 @@ details p{color:var(--soft)}
     var u=new URL(a.href); Object.keys(add).forEach(function(k){u.searchParams.set(k,add[k]);}); a.href=u.toString();
   });
 }catch(e){}})();
+</script>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="hop.clickbank.net"]');if(a&&window.ttq){try{ttq.track('ClickButton',{content_id:'btfd',content_name:'Brain Training for Dogs',description:(new URL(a.href)).searchParams.get('tid')||''});}catch(_){}}},true);
 </script>
 </body>
 </html>

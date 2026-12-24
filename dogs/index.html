@@ -58,6 +58,14 @@ details p{color:var(--soft)}
   ttq.track('ViewContent',{content_id:'btfd',content_name:'Brain Training for Dogs',content_type:'product',value:67,currency:'USD'});
 }(window, document, 'ttq');
 </script>
+<!-- Quora Pixel Code (JS Helper) -->
+<script>
+!function(q,e,v,n,t,s){if(q.qp) return; n=q.qp=function(){n.qp?n.qp.apply(n,arguments):n.queue.push(arguments);}; n.queue=[];t=document.createElement(e);t.async=!0;t.src=v; s=document.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t,s);}(window, 'script', 'https://a.quora.com/qevents.js');
+qp('init', '44787e2f25784ff3b91bfc83f29cf198');
+qp('track', 'ViewContent');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://q.quora.com/_/ad/44787e2f25784ff3b91bfc83f29cf198/pixel?tag=ViewContent&noscript=1"/></noscript>
+<!-- End of Quora Pixel Code -->
 </head>
 <body>
 <div class="disc">Independent review page. If you buy through our link we may earn a commission, at no extra cost to you. <a href="/disclosure/">Details</a></div>
@@ -205,6 +213,7 @@ details p{color:var(--soft)}
   var q=new URLSearchParams(location.search), add={};
   var src=(q.get('utm_source')||'').toLowerCase();
   if(q.get('ttclid')||src==='tiktok'){add.traffic_source='tiktok';add.traffic_type='paid';}
+  else if(src){add.traffic_source=src.replace(/[^a-z0-9_-]/g,'').slice(0,30);add.traffic_type='paid';}
   ['campaign','adgroup','ad','creative'].forEach(function(k){var v=q.get(k);if(v&&v.indexOf('__')!==0)add[k]=v.slice(0,100);});
   var t=q.get('ttclid'); if(t){add.ttclid=t; add.extclid=t;}
   if(!Object.keys(add).length) return;
@@ -214,7 +223,7 @@ details p{color:var(--soft)}
 }catch(e){}})();
 </script>
 <script>
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="hop.clickbank.net"]');if(a&&window.ttq){try{ttq.track('ClickButton',{content_id:'btfd',content_name:'Brain Training for Dogs',description:(new URL(a.href)).searchParams.get('tid')||''});}catch(_){}}},true);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="hop.clickbank.net"]');if(a&&window.qp){try{qp('track','InitiateCheckout');}catch(_){}}if(a&&window.ttq){try{ttq.track('ClickButton',{content_id:'btfd',content_name:'Brain Training for Dogs',description:(new URL(a.href)).searchParams.get('tid')||''});}catch(_){}}},true);
 </script>
 </body>
 </html>

@@ -191,11 +191,17 @@ details p{color:var(--soft)}
 </div></footer>
 <div class="sticky"><span>$67 · 60-day guarantee</span><a class="btn" href="https://hop.clickbank.net/?affiliate=mzmza&amp;vendor=brainydogs&amp;tid=ttl_sticky" rel="sponsored nofollow">See the course</a></div>
 <script>
+/* Pass TikTok ad data into ClickBank's affiliate tracking parameters */
 (function(){try{
-  var q=new URLSearchParams(location.search);
-  if(q.get('src')==='bemob'){
-    document.querySelectorAll('a[href*="hop.clickbank.net"]').forEach(function(a){a.href='https://zxsbx.bemobtrcks.com/click';});
-  }
+  var q=new URLSearchParams(location.search), add={};
+  var src=(q.get('utm_source')||'').toLowerCase();
+  if(q.get('ttclid')||src==='tiktok'){add.traffic_source='tiktok';add.traffic_type='paid';}
+  ['campaign','adgroup','ad','creative'].forEach(function(k){var v=q.get(k);if(v&&v.indexOf('__')!==0)add[k]=v.slice(0,100);});
+  var t=q.get('ttclid'); if(t){add.ttclid=t; add.extclid=t;}
+  if(!Object.keys(add).length) return;
+  document.querySelectorAll('a[href*="hop.clickbank.net"]').forEach(function(a){
+    var u=new URL(a.href); Object.keys(add).forEach(function(k){u.searchParams.set(k,add[k]);}); a.href=u.toString();
+  });
 }catch(e){}})();
 </script>
 </body>

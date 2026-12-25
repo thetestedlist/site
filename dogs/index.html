@@ -208,7 +208,13 @@ qp('track', 'ViewContent');
 }catch(e){}})();
 </script>
 <script>
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="hop.clickbank.net"]');if(a&&window.qp){try{qp('track','InitiateCheckout');}catch(_){}}if(a&&window.ttq){try{ttq.track('ClickButton',{content_id:'btfd',content_name:'Brain Training for Dogs',description:(new URL(a.href)).searchParams.get('tid')||''});}catch(_){}}},true);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="hop.clickbank.net"]');if(!a)return;var href=a.href,tid='';try{tid=(new URL(href)).searchParams.get('tid')||'';}catch(_){}
+  try{if(window.ttq)ttq.track('ClickButton',{content_id:'btfd',content_name:'Brain Training for Dogs',description:tid});}catch(_){}
+  try{if(window.qp)qp('track','InitiateCheckout');}catch(_){}
+  try{if(window.clarity)clarity('event','cta_click_'+tid);}catch(_){}
+  if(e.metaKey||e.ctrlKey||e.shiftKey||e.button===1)return;
+  e.preventDefault();var gone=false;function go(){if(gone)return;gone=true;location.href=href;}setTimeout(go,450);
+},true);
 </script>
 </body>
 </html>

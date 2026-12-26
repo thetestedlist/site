@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-label="Illustration of a sewing table with a paper pattern, fabric, scissors, thread spools and a finished dress on a form">
+<rect width="1200" height="560" fill="#f6efe8"/>
+<rect y="400" width="1200" height="160" fill="#d9c2a7"/>
+<rect y="400" width="1200" height="10" fill="#c4a988"/>
+<g transform="translate(110 250)">
+<path d="M0 150 L40 0 L420 0 L460 150 Z" fill="#fff9ef" stroke="#c9b79c" stroke-width="3"/>
+<path d="M120 25 C160 25 170 60 200 60 C230 60 240 25 280 25 L300 130 L100 130 Z" fill="none" stroke="#1f7a4d" stroke-width="4" stroke-dasharray="10 7"/>
+<line x1="200" y1="40" x2="200" y2="120" stroke="#e07a2f" stroke-width="3"/>
+<path d="M190 52 L200 40 L210 52" fill="none" stroke="#e07a2f" stroke-width="3"/>
+<path d="M190 108 L200 120 L210 108" fill="none" stroke="#e07a2f" stroke-width="3"/>
+</g>
+<g transform="translate(560 300)">
+<path d="M0 100 C40 60 120 90 170 50 C220 10 300 40 330 100 Z" fill="#e8a0a8"/>
+<path d="M20 100 C60 75 130 98 175 70 C220 42 290 62 315 100" fill="none" stroke="#c9737e" stroke-width="3"/>
+</g>
+<g transform="translate(560 330) rotate(-18)">
+<circle cx="0" cy="0" r="16" fill="none" stroke="#45505a" stroke-width="7"/>
+<circle cx="0" cy="44" r="16" fill="none" stroke="#45505a" stroke-width="7"/>
+<path d="M12 8 L120 -14 L14 22 Z" fill="#9aa6b1"/>
+<path d="M12 36 L120 58 L14 22 Z" fill="#b6c0c9"/>
+</g>
+<g transform="translate(470 220)">
+<rect x="0" y="40" width="44" height="70" rx="6" fill="#c9a06b"/><rect x="4" y="50" width="36" height="50" fill="#1f7a4d"/>
+<rect x="60" y="56" width="40" height="54" rx="6" fill="#c9a06b"/><rect x="64" y="64" width="32" height="38" fill="#e07a2f"/>
+</g>
+<g transform="translate(930 70)">
+<line x1="70" y1="330" x2="70" y2="400" stroke="#6b4b30" stroke-width="8"/>
+<path d="M30 400 L110 400" stroke="#6b4b30" stroke-width="8" stroke-linecap="round"/>
+<path d="M40 30 C40 10 100 10 100 30 L110 80 L30 80 Z" fill="#efe4d6" stroke="#c9b79c" stroke-width="3"/>
+<path d="M30 80 L110 80 L150 330 L-10 330 Z" fill="#2f8f63"/>
+<path d="M30 80 L110 80 L102 120 L38 120 Z" fill="#1f7a4d"/>
+<path d="M0 300 C40 315 100 315 140 300" fill="none" stroke="#1a6a43" stroke-width="4"/>
+<circle cx="70" cy="100" r="5" fill="#fff"/>
+</g>
+<g fill="#1f7a4d" opacity=".12"><circle cx="1080" cy="60" r="40"/><circle cx="60" cy="80" r="28"/></g>
+</svg>

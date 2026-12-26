@@ -20,6 +20,7 @@ main{flex:1}
 .step{display:none}.step.on{display:block;animation:in .25s ease}
 @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .hero-img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:16px;display:block;margin:4px 0 16px}
+.hero-sm{aspect-ratio:16/6;margin:2px 0 10px}
 h1{font-size:clamp(28px,7.4vw,40px)}
 h2{font-size:clamp(23px,6vw,30px);margin-bottom:14px}
 .sub{color:var(--soft);font-size:17px;margin-bottom:18px}
@@ -73,9 +74,15 @@ qp('track', 'ViewContent');
 
   <section class="step on" data-step="0" style="padding:0">
     <h1>Your dog isn't bad. He's bored.</h1>
-    <img class="hero-img" src="/assets/img/dog-bored-cushion.jpg" width="1200" height="675" alt="A golden retriever lying next to a chewed-up couch cushion" fetchpriority="high">
-    <p class="sub">Answer 5 quick questions and see what's most likely behind the chewing, barking or jumping, and what to try first.</p>
-    <button class="btn go" data-next>Start the 30-second quiz</button>
+    <img class="hero-img hero-sm" src="/assets/img/dog-bored-cushion.jpg" width="1200" height="675" alt="A golden retriever lying next to a chewed-up couch cushion" fetchpriority="high">
+    <p class="sub">Take the free 30-second quiz. Tap an answer to start.</p>
+    <div class="qn">Question 1 of 5</div><h2>How old is your dog?</h2>
+    <div class="opts">
+      <button class="opt opt0" data-v="puppy"><span>🐶</span>Under 1 year</button>
+      <button class="opt opt0" data-v="young"><span>🐕</span>1 to 3 years</button>
+      <button class="opt opt0" data-v="adult"><span>🦮</span>3 to 8 years</button>
+      <button class="opt opt0" data-v="senior"><span>🐾</span>8 years or older</button>
+    </div>
     <p class="mini">Free · No email needed</p>
   </section>
 
@@ -163,7 +170,7 @@ qp('track', 'ViewContent');
 var A={},steps=[].slice.call(document.querySelectorAll('.step')),cur=0,TOTAL=7;
 function track(n,p){try{if(window.clarity)clarity('event',n);}catch(_){}}
 function show(i){steps.forEach(function(s){s.classList.toggle('on',+s.dataset.step===i)});cur=i;document.getElementById('bar').style.width=Math.min(100,i/TOTAL*100)+'%';window.scrollTo(0,0);}
-document.querySelector('[data-next]').addEventListener('click',function(){track('quiz_start');show(1)});
+document.querySelectorAll('.opt0').forEach(function(b){b.addEventListener('click',function(){A.age=b.dataset.v;try{if(window.clarity)clarity('set','q_age',b.dataset.v);}catch(_){}track('quiz_start');track('quiz_q1');show(2);});});
 steps.forEach(function(s){var q=s.dataset.q;if(!q)return;s.querySelectorAll('.opt').forEach(function(b){b.addEventListener('click',function(){A[q]=b.dataset.v;try{if(window.clarity)clarity('set','q_'+q,b.dataset.v);}catch(_){}track('quiz_q'+s.dataset.step);
   var n=+s.dataset.step+1; if(n===6){show(6);setTimeout(result,1400);}else show(n);});});});
 var P={chewing:['chewing and destroying things','A bored dog looks for a job, and your cushions are the nearest one.'],barking:['barking at everything','Barking is often a busy brain with nothing to do, so every sound becomes an event.'],jumping:['jumping on people','Jumping is excitement with nowhere to go. Dogs that learn to focus calm down faster.'],leash:['pulling on the leash','Pulling often comes from a dog that is over-excited and hasn\'t learned to focus on you.'],ignores:['ignoring you when you call','Dogs tune out when listening to you has never been a fun game.']};

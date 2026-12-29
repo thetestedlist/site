@@ -188,7 +188,7 @@ var order=[["sniff","Warm up (sniff)",A.sniff,0],["move","Move",mv,0],["think","
 if(T===10)order=[order[0],order[2],order[4]];
 var used={};order.forEach(function(o){used[o[0]]=(used[o[0]]||0)+1;});
 var h='<p class="pf-title">Your '+T+'-minute rainy-day plan</p>';
-order.forEach(function(o){var m=Math.max(2,Math.round(T*share[o[0]]/used[o[0]]));var g=pick(o[2],o[3]);h+='<div class="blk"><span class="mins">'+m+' min</span><b>'+o[1]+':</b> '+g[0]+'. '+g[1]+'</div>';});
+var ms=order.map(function(o){return Math.max(2,Math.round(T*share[o[0]]/used[o[0]]));});var big=0;ms.forEach(function(v,i){if(v>ms[big])big=i;});ms[big]=Math.max(2,ms[big]+T-ms.reduce(function(a,b){return a+b;},0));order.forEach(function(o,i){var m=ms[i];var g=pick(o[2],o[3]);h+='<div class="blk"><span class="mins">'+m+' min</span><b>'+o[1]+':</b> '+g[0]+'. '+g[1]+'</div>';});
 var tip=st.a==="pup"?"Puppies tire fast: stop while it's still fun and let them nap.":(st.e==="high"?"High-energy dog? Do this plan twice today, morning and evening.":(st.a==="senior"?"Seniors: keep moves gentle and on non-slip floors.":"Finish with the calm-down game so your dog learns to settle."));
 h+='<p class="cap">'+tip+' More game ideas below.</p>';
 document.getElementById('planout').innerHTML=h;}

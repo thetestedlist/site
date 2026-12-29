@@ -104,7 +104,11 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     <button class="pf-o" data-v="home">Mostly when I'm home</button><button class="pf-o" data-v="alone">Mostly when I'm out</button><button class="pf-o" data-v="any">Any time, all day</button><button class="pf-o" data-v="sudden">It started suddenly</button></div>
   <div class="pf-q" data-q="what"><p><strong>3. What does he go for?</strong></p>
     <button class="pf-o" data-v="mine">Shoes, socks, my stuff</button><button class="pf-o" data-v="house">Furniture, walls, doors</button><button class="pf-o" data-v="eats">Swallows non-food items</button><button class="pf-o" data-v="toys">Destroys his toys fast</button></div>
-  <div id="pf-res" class="pick" hidden><span class="cause" id="r-cause"></span><p class="pf-title" id="r-title"></p><p id="r-why"></p><div id="r-next"></div><p class="pf-title" style="font-size:17px;margin-top:14px">Start tonight (free)</p><div class="steps" id="r-steps"></div><div id="r-list"></div></div>
+  <div id="pf-res" class="pick" hidden><span class="cause" id="r-cause"></span><p class="pf-title" id="r-title"></p><p id="r-why"></p><div class="ml-wrap" id="ml-plan" style="margin:14px 0;border:2px solid var(--acc);border-radius:14px;padding:14px;background:#fff">
+  <p class="pf-title" style="font-size:18px;margin:0 0 4px">Get the full 7-day plan for this, free</p>
+  <p style="margin:0 0 8px">One short game a day by email for a week, to turn that chewing energy into something useful. Free, unsubscribe anytime.</p>
+  <div class="ml-box"><div class="ml-embedded" data-form="zYS1RP"></div></div>
+</div><div id="r-next"></div><p class="pf-title" style="font-size:17px;margin-top:14px">Start tonight (free)</p><div class="steps" id="r-steps"></div><div id="r-list"></div></div>
 </div>
 
 <div class="note"><strong>How we made this guide:</strong> we compared advice from animal-welfare groups and vets (sources at the bottom) and turned it into a quick decision tool and a 7-day plan. We're not vets and this isn't medical advice. If your dog swallows objects or the chewing started out of nowhere, talk to your vet first.</div>
@@ -128,11 +132,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   <a class="btn" href="/dogs/?traffic_source=seo&amp;creative=stopchew_quiz">Take the free dog quiz</a>
 </div>
 
-<div class="ml-wrap" id="ml-plan">
-  <h2>Free 7-day brain game plan</h2>
-  <p>Get one short brain game a day by email for a week, picked to burn the energy that ends up on your couch. Free, unsubscribe anytime.</p>
-  <div class="ml-box"><div class="ml-embedded" data-form="zYS1RP"></div></div>
-</div>
+<div class="cta"><p><strong>Free 7-day plan by email:</strong> answer the 3 quick questions in the cause finder and we'll match the plan to your dog.</p><a class="btn" href="#finder">Go to the cause finder</a></div>
 <h2 id="plan">The 7-day plan to stop destructive chewing</h2>
 <div class="tbl"><table><thead><tr><th>Day</th><th>What to do</th><th>Why it works</th></tr></thead><tbody>
 <tr><td>1</td><td>Dog-proof one room: shoes, cables, remotes and laundry out of reach. Use a gate or playpen when you can't watch.</td><td>Every successful chew of the wrong thing makes the habit stronger. Remove the chances first.</td></tr>
@@ -206,7 +206,7 @@ if(A.age&&A.when&&A.what){var r=C[pick(A)];var box=document.getElementById('pf-r
 document.getElementById('r-cause').textContent=r.c;document.getElementById('r-title').textContent=r.t;document.getElementById('r-why').textContent=r.w;
 var st=document.getElementById('r-steps');st.innerHTML='';r.s.forEach(function(x){var p=document.createElement('p');p.className='step';p.textContent=x;st.appendChild(p);});
 var l=document.getElementById('r-list');l.innerHTML='';r.k.forEach(function(k,i){var d=document.createElement('div');d.className='res-item';d.innerHTML='<strong>'+(i?'Also useful: ':'Start with: ')+N[k][0]+'</strong><br><a class="btn" target="_blank" rel="sponsored nofollow noopener" data-cta="amz_stopchew_finder_'+k+'" href="'+N[k][1]+'">Check it on Amazon</a>';l.appendChild(d);});
-var nx=document.getElementById('r-next');var key=pick(A);
+var nx=document.getElementById('r-next');var key=pick(A);try{document.getElementById('ml-plan').style.display=(key==='vet')?'none':'';clarity('event','ml_shown_stopchew');}catch(_){}
 var hook={alone:'Want a calmer dog when you leave?',bored:'The long-term fix for boredom chewing: give his brain a job',teeth:'Teach your puppy what is OK to chew, through play',attn:'Give him a better way to get your attention',toys:'Burn that power-chewer energy with brain work'};
 var why={alone:'Short brain games before you leave can help many dogs settle when they are home alone.',bored:'Daily 10-minute brain games are one of the best fixes for boredom chewing.',teeth:'Short training games also teach puppies what they are allowed to chew.',attn:'Brain games give your dog a better way to get your attention.',toys:'Brain games burn the energy that power chewers take out on toys.'};
 nx.innerHTML=(key==='vet')?'<p class="cap">Then come back to the <a href="#plan">7-day plan</a>.</p>':'<div class="cta-hot"><p class="cta-h">'+hook[key]+'</p><p style="margin:6px 0">'+why[key]+'</p><ul class="cta-l"><li>21 short brain games, about 10 to 15 minutes a day</li><li>Video lessons by CPDT-KA certified trainer Adrienne Farricelli</li><li>Reward-based, no punishment</li><li>60-day money-back guarantee from the seller</li></ul><a class="btn cta-big" target="_blank" rel="sponsored nofollow noopener" data-cta="btfd_stopchew_finder_'+key+'" href="https://hop.clickbank.net/?affiliate=mzmza&vendor=brainydogs&tid=stopchew_find_'+key+'&traffic_source=organic">See the 21 games &rarr;</a><p class="cap" style="margin-top:8px">Affiliate link. Prefer to read first? <a href="/brain-training-for-dogs-review/">Our honest review</a></p></div>';
